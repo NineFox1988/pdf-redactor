@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-redactor"
+version = "1.0.0"
+description = "职称评审 PDF 打码工具：真删除文字层，批量处理，自定义规则，全程本地"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "职称评审 PDF 打码工具" }]
+keywords = ["pdf", "redaction", "privacy", "pyside6", "pymupdf"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: X11 Applications :: Qt",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Office/Business",
+]
+dependencies = [
+    "PySide6-Essentials>=6.6",
+    "PyMuPDF>=1.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pyinstaller>=6.6"]
+
+[project.gui-scripts]
+pdf-redactor = "pdf_redactor.app:main"
+
+[project.scripts]
+pdf-redactor-cli = "pdf_redactor.cli:main"
+
+[project.urls]
+Homepage = "https://example.invalid/pdf-redactor"
+
+[tool.setuptools]
+packages = ["pdf_redactor", "pdf_redactor.ui"]
+
+[tool.setuptools.package-data]
+pdf_redactor = ["assets/*"]
