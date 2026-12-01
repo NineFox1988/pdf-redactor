@@ -232,4 +232,14 @@ pdf-redactor-cli 名单.pdf -r my-rules.json --suffix _脱敏
 
 ## 许可
 
-MIT。
+**AGPL-3.0-or-later**（GNU Affero General Public License v3 或更高版本），完整条款见 [LICENSE](LICENSE)。
+
+为什么不是 MIT：打码引擎依赖 **MuPDF**（通过 PyMuPDF 调用），MuPDF 采用 AGPL-3.0 或 Artifex 商业许可。
+本项目的二进制里随包分发了 `libmupdf`，因此整体必须按 AGPL 发布——
+简单的说：**你可以自由使用、修改、再分发（含商用），但如果修改后对外提供，必须同样开放源码**；
+如果把它做成在线服务，还要按 AGPL 第 13 条向使用者提供源码。
+
+第三方组件（MuPDF / Qt / Python）的许可、源码获取方式和替换说明，见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+
+**想在闭源产品里用？** 需要先向 [Artifex](https://artifex.com/licensing/) 购买 MuPDF 商业许可，
+之后可联系作者就本项目代码另行商洽 MIT/Apache-2.0 的宽松授权（dual licensing）。

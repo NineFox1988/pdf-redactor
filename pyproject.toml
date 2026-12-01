@@ -8,14 +8,14 @@ version = "1.0.0"
 description = "职称评审 PDF 打码工具：真删除文字层，批量处理，自定义规则，全程本地"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "AGPL-3.0-or-later" }
 authors = [{ name = "职称评审 PDF 打码工具" }]
 keywords = ["pdf", "redaction", "privacy", "pyside6", "pymupdf"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Environment :: X11 Applications :: Qt",
     "Intended Audience :: End Users/Desktop",
-    "License :: OSI Approved :: MIT License",
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
     "Operating System :: MacOS",
     "Operating System :: Microsoft :: Windows",
     "Operating System :: POSIX :: Linux",

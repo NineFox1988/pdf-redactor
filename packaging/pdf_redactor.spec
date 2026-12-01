@@ -17,6 +17,12 @@ for name in ("icon.png", "icon.ico", "icon.icns"):
     if os.path.exists(path):
         datas.append((path, "assets"))
 
+# 许可与第三方声明随包分发（AGPL 合规：接收者据此获知源码地址与 Qt/Python 许可）
+for name in ("LICENSE", "THIRD-PARTY-NOTICES.md"):
+    path = os.path.join(ROOT, name)
+    if os.path.exists(path):
+        datas.append((path, "."))
+
 excludes = [
     "tkinter", "pytest", "setuptools", "pip", "numpy", "PIL.ImageQt",
     "PySide6.QtQml", "PySide6.QtQuick", "PySide6.QtWebEngineCore", "PySide6.Qt3DCore",
